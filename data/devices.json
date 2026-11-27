@@ -1,0 +1,20 @@
+[
+  {
+    "id": "token-x",
+    "type": "实体",
+    "inventory_status": "verified",
+    "aaguid": "ea9b8d66-9274-4bab-8339-de3755a5b5ca"
+  },
+  {
+    "id": "sync-y",
+    "type": "同步",
+    "inventory_status": "external",
+    "aaguid": "00000000-0000-0000-0000-000000000000"
+  },
+  {
+    "id": "unknown-z",
+    "type": "未查明",
+    "inventory_status": "pending",
+    "aaguid": "00000000-0000-0000-0000-000000000000"
+  }
+]

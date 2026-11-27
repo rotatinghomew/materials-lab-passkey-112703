@@ -1,0 +1,18 @@
+[
+  {
+    "id": "loan-14",
+    "user": "u12",
+    "device": "token-x",
+    "starts": 0,
+    "ends": 60,
+    "custodian": "Inv-A"
+  },
+  {
+    "id": "loan-15",
+    "user": "u13",
+    "device": "token-x",
+    "starts": 70,
+    "ends": 130,
+    "custodian": "Inv-A"
+  }
+]

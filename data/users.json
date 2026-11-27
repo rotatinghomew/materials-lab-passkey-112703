@@ -1,0 +1,24 @@
+[
+  {
+    "subject": "u12",
+    "institute": "工艺",
+    "types": [
+      "同步",
+      "实体"
+    ]
+  },
+  {
+    "subject": "u13",
+    "institute": "装样",
+    "types": [
+      "实体"
+    ]
+  },
+  {
+    "subject": "helpdesk",
+    "institute": "设施",
+    "types": [
+      "协助"
+    ]
+  }
+]

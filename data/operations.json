@@ -1,0 +1,10 @@
+[
+  {
+    "id": "read_schedule",
+    "assurance": "登录"
+  },
+  {
+    "id": "approve_load",
+    "assurance": "有效实体密钥"
+  }
+]

@@ -1,0 +1,85 @@
+[
+  {
+    "at": 15,
+    "kind": "登记开始",
+    "ref": "u12",
+    "facts": {
+      "device": "token-x",
+      "request": "reg-1"
+    }
+  },
+  {
+    "at": 20,
+    "kind": "本人确认",
+    "ref": "u12",
+    "facts": {
+      "request": "reg-1"
+    }
+  },
+  {
+    "at": 25,
+    "kind": "会话建立",
+    "ref": "u12",
+    "facts": {
+      "device": "token-x"
+    }
+  },
+  {
+    "at": 48,
+    "kind": "再次登记开始",
+    "ref": "u12",
+    "facts": {
+      "device": "token-x",
+      "request": "reg-2"
+    }
+  },
+  {
+    "at": 60,
+    "kind": "设备归还",
+    "ref": "loan-14",
+    "facts": {}
+  },
+  {
+    "at": 70,
+    "kind": "领用",
+    "ref": "loan-15",
+    "facts": {}
+  },
+  {
+    "at": 81,
+    "kind": "本人确认",
+    "ref": "u12",
+    "facts": {
+      "request": "reg-2"
+    }
+  },
+  {
+    "at": 84,
+    "kind": "登记开始",
+    "ref": "u13",
+    "facts": {
+      "device": "token-x",
+      "request": "reg-3"
+    }
+  },
+  {
+    "at": 90,
+    "kind": "保管端失联",
+    "ref": "token-x",
+    "facts": {}
+  },
+  {
+    "at": 101,
+    "kind": "尝试批准",
+    "ref": "u12",
+    "facts": {
+      "operation": "approve_load"
+    }
+  },
+  {
+    "at": 120,
+    "kind": "保管端恢复",
+    "ref": "token-x",
+    "facts": {}
+  }
+]
